@@ -1,0 +1,33 @@
+body {
+  background-color: #2f4f4f; /* Qoramtir yashil */
+  margin: 0;
+  padding: 20px;
+  font-family: sans-serif;
+  color: black;
+}
+
+.heading {
+  text-align: center;
+  color: white;
+  background-color: #3b1212; /* To'q qizil */
+  padding: 20px;
+  margin: 0 auto 30px;
+  width: fit-content;
+  border-radius: 5px;
+}
+
+.main-box {
+  background-color: red; /* Marginni ko'rsatish uchun */
+  padding: 30px;
+  margin: 0 auto;
+  width: 70%;
+}
+
+.inner-box {
+  background-color: turquoise; /* Paddingni ko'rsatish uchun */
+  padding: 30px;
+  margin-bottom: 30px;
+  border: 10px solid black;
+  font-weight: bold;
+  text-align: center;
+}
